@@ -1,0 +1,97 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    width: 100%;
+}
+
+
+.secseven-sec {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 1000px;
+  gap: 50px;
+  font-size: 14px;
+  padding: 0 100px;
+  /* color: black; */
+  /* background-color: rebeccapurple; */
+}
+.secseven-sec p{
+    color: black;
+}
+
+.whystudy {
+  font-size: 40px;
+  font-weight: 400;
+  padding: 0 20px;
+  /* background-color: #00208a; */
+}
+
+.atom-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  /* width: 200px;
+  height: 200px; */
+  gap: 10px;
+  /* background-color: #2ea3f2; */
+  /* background-color: rebeccapurple; */
+
+
+}
+
+.atomimg {
+  width: 50px;
+  height: 50px;
+}
+
+.atom {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+  /* background-color: red; */
+  width: 700px;
+  /* width: 90%; */
+
+}
+
+.each {
+  display: flex;
+  flex-direction: column;
+  /* flex-wrap: wrap; */
+  gap: 5px;
+  width: 300px;
+  height: 150px;
+  /* background-color: #2ea3f2; */
+
+
+}
+
+.faQ {
+  background-color: #090326;
+  width: 100%;
+  height: 70vh;
+}
+
+.blueee {
+  width: 100%;
+  height: 550px;
+  background-color: #090326;
+  display: flex;
+  color: white;
+  justify-content: center;
+  padding: 50px;
+}
+
+
+
+
+
+@media (max-width:980px) {
+
+}

@@ -1,0 +1,78 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+   font-family: "Poppins", sans-serif;
+}
+
+body{
+    width: 100%;
+}
+
+.news {
+  width: 100%;
+  background-color: #f0f1ff;
+  display: flex;
+  height: 800px;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+
+#cards {
+  width: 25%;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  /* background-color: red; */
+  /* padding: 20px; */
+}
+
+#card-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  /* background-color: goldenrod; */
+  /* height: 2000px; */
+}
+
+.newsimg {
+  width: 100%;
+  /* padding: 20px; */
+
+}
+
+.newstext {
+  padding: 15px;
+  background-color: white;
+  color: #66686b;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.newsp {
+  font-size: 40px;
+  font-weight: 600;
+  color: #000000;
+}
+
+#newstext {
+  justify-content: center;
+  display: flex;
+  gap: 700px;
+}
+
+.newsbutton {
+  width: 120px;
+  background-color: #00208a;
+  color: white;
+  height: 60px;
+  border: none;
+  border-radius: 15px;
+}

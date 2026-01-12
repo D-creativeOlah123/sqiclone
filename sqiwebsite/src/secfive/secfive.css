@@ -1,0 +1,69 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+   font-family: "Poppins", sans-serif;
+}
+
+body{
+    width: 100%;
+}
+.section5{
+    width: 100%;
+    height: 60vh;
+    padding: 50px 100px;
+    background-color: rgba(162, 0, 255, 0.247);
+    display: flex;
+    justify-content: space-between;
+    background-image: url(https://edu.sqi.ng/wp-content/uploads/2020/08/DSC_9054-scaled.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-blend-mode: overlay;
+}
+.section5a{
+    width: 35%;
+    height: 70%;
+    background-color: aqua;
+    border-radius: 20px;
+}
+.section5b{
+    width: 60%;
+    height: 100%;
+    padding: 0 15px;
+    /* background-color: aqua; */
+}
+.section5b h1{
+    font-size: 40px;
+    font-weight: 700;
+    color: white;
+}
+.section5b p{
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 30px;
+
+}
+.section5b button{
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    outline: none;
+    margin-top: 20px;
+}
+
+@media (max-width:980px) {
+.section5{
+    flex-direction: column;
+    height: auto;
+}
+.section5a{
+   width: 80%;  
+   height: auto;
+}
+.section5b{
+    width: 80%;
+    height: auto;
+}
+}

@@ -1,0 +1,111 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+   font-family: "Poppins", sans-serif;
+}
+
+body{
+    width: 100%;
+}
+
+.testimonials {
+  display: flex;
+  flex-direction: column;
+  padding: 130px;
+  gap: 50px;
+}
+
+.ib-review {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  width: 450px;
+  height: 300px;
+}
+
+
+.ib-reviewimg {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+
+}
+
+.review-card {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  color: black;
+
+}
+/* ::-webkit-scrollbar{
+  width: 100px;
+} */
+
+.seyi-review {
+  width: 450px;
+  height: 250px;
+  background-color: #fafafa;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow: hidden;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  font-weight: 400;
+}
+.seyi-review p{
+   color: black;
+}
+
+.seyi-flex {
+  display: flex;
+  gap: 20px;
+}
+
+.text-review {
+  display: flex;
+  flex-direction: column;
+}
+
+.review-icon {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow: hidden;
+}
+
+.seyi-text {
+  height: 100%;
+  overflow-y: auto;
+
+}
+
+.sideimg {
+  background-image: url(imgi_16_conference_image_15.jpeg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 500px;
+  height: 715px;
+  /* padding-top: 50px; */
+}
+
+
+
+
+
+
+@media (max-width:980px) {
+ .review-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: black;
+
+} 
+
+}
+

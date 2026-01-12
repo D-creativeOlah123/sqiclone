@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+   font-family: "Poppins", sans-serif;
+}
+
+body{
+    width: 100%;
+}
+.secfour-sec{
+    width: 100%;
+    height: 70vh;
+    padding: 0 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* background-color: rebeccapurple; */
+}
+
+.alumni {
+  /* display: flex; */
+  /* flex-direction: column; */
+  width: 100%;
+  height: 50vh;
+  margin: auto;
+  /* justify-content: center; */
+  /* align-items: center; */
+  /* padding: 0 50px; */
+  /* flex-wrap: wrap; */
+  /* background-color: rgb(255, 255, 255); */
+
+}
+
+.alumni-img {
+  width: 23%;
+  height: 40px;
+}
+
+h2{
+    font-size: 27px;
+    width: 50%;
+    font-weight: 600;
+    color:rgb(51, 51, 51);
+}
+
+@media (max-width:980px) {
+.secfour-sec{
+  display: none;
+}
+}
